@@ -1,0 +1,29 @@
+{
+  "access_right": "open",
+  "creators": [
+    {
+      "affiliation": "Spark AI NLP, Fredericton, New Brunswick, Canada",
+      "name": "Brisson, Jean-Fran\u00e7ois",
+      "orcid": "0009-0000-9778-5374"
+    }
+  ],
+  "description": "<p>A friendly light person who asks permission first. Accountable AI explanations for synthetic coherence signals: NVIDIA Nemotron via Nebius Token Factory, with every claim re-computed before display. Synthetic data only; not a medical device. Zero external replication so far. FAILs and negative results are kept in the repository.</p>",
+  "keywords": [
+    "synthetic",
+    "negative results",
+    "reproducible",
+    "zero external replication"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/sparkainlp-x/sparkholo-coherence-agent",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "title": "Sparkholo coherence agent",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "license": "Apache-2.0"
+}
